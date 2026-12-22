@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "396135574712",
+    "project_id": "bai-thuc-hanh-6-dthu",
+    "storage_bucket": "bai-thuc-hanh-6-dthu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396135574712:android:d50062a1534297ed7b184d",
+        "android_client_info": {
+          "package_name": "com.example.my_first_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZMeB60wSnlMhlhxjGOm9zyeGta5uXxVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
